@@ -17,7 +17,7 @@ https://glassforge.felipeicaza.dev/
 
 ## 📸 Preview
 
-![GlassForge Screenshot](./public/readme/hero.png)
+![GlassForge Screenshot](./public/hero.png)
 
 ## ✨ Features
 
